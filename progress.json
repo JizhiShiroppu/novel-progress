@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:00:19+08:00",
+  "updated_at": "2026-12-10T14:00:16+08:00",
   "timezone": "Asia/Shanghai",
   "count_method": "Unicode letters and numbers; Markdown headings, frontmatter, code blocks, comments and image links excluded.",
   "totals": {
@@ -117,7 +117,7 @@
   ],
   "last_manuscript_change": "2026-11-24",
   "rhythm": {
-    "tracking_span_days": 76,
+    "tracking_span_days": 77,
     "snapshot_days": 42,
     "manuscript_active_days": 40,
     "current_streak_days": 0,
@@ -963,8 +963,8 @@
   ],
   "averages": {
     "recent_seven_days": {
-      "start": "2026-12-03",
-      "end": "2026-12-09",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
       "days": 7,
       "per_day": {
         "formal": 0.0,
@@ -976,14 +976,14 @@
     },
     "before_recent_seven_days": {
       "baseline_date": "2026-09-25",
-      "end": "2026-12-02",
-      "days": 68,
+      "end": "2026-12-03",
+      "days": 69,
       "per_day": {
-        "formal": 965.7205882352941,
-        "working": 655.4411764705883,
-        "outline": -229.88235294117646,
-        "settings": 11058.823529411764,
-        "agent_working": 2229.9117647058824
+        "formal": 951.7246376811594,
+        "working": 645.9420289855072,
+        "outline": -226.55072463768116,
+        "settings": 10898.550724637682,
+        "agent_working": 2197.5942028985505
       }
     }
   }
